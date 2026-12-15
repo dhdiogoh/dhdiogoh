@@ -1,7 +1,5 @@
 <div align="center">
 
-<img src="assets/banner.png" alt="Diogo Henrique, Desenvolvedor Full Stack e IA" width="100%" />
-
 <img src="https://github.com/dhdiogoh.png?size=200" width="140" style="border-radius:50%" alt="Foto do Diogo" />
 
 # Olá, eu sou o Diogo 👋
