@@ -70,7 +70,7 @@
 | [**QueroExtra**](https://github.com/BermaxCulture/queroextra-app) | Marketplace com pagamento via Pix, split e custódia, com idempotência nos webhooks. Código público |
 | [**Portfólio**](https://github.com/dhdiogoh/personal-dev-site) | Meu site com demos interativas dos projetos que entreguei. [Ver ao vivo](https://diogohenrique-dev.vercel.app/portfolio) |
 | **Clunk** | SaaS multi-tenant de gestão de projetos, tarefas e clientes, com isolamento de dados em três camadas |
-| **Fila de atendimento com WhatsApp** | Cadastro por QR Code, painel em tempo real e avisos pela WhatsApp Cloud API oficial. Em 2 dias: 101 inscritos e 84% de comparecimento |
+| [**Fila de atendimento com WhatsApp**](https://github.com/dhdiogoh/fila-whatsapp-link-church) | Cadastro por QR Code, painel em tempo real e avisos pela WhatsApp Cloud API oficial. Em 2 dias: 101 inscritos e 84% de comparecimento |
 | **Agentes de IA com RAG** | 5 agentes em containers Docker integrados ao CRM de um cliente, com guardrails contra prompt injection e mascaramento de PII |
 
 ## 📫 Contato
